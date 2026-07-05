@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "egyptian-competitor-analyzer"
+version = "1.0.0"
+description = "Multi-agent AI system for Arabic-language competitor analysis in the Egyptian market"
+readme = "README.md"
+requires-python = ">=3.13"
+keywords = ["crewai", "egypt", "competitor-analysis", "arabic", "ai-agents"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+    "crewai==1.15.1",
+    "crewai-tools==1.15.1",
+    "gradio==6.19.0",
+    "httpx==0.28.1",
+    "pydantic==2.12.5",
+    "pydantic-settings==2.10.1",
+]
+
+[project.urls]
+Repository = "https://github.com/KerOo2001/egyptian-competitor-analyzer"
+Issues = "https://github.com/KerOo2001/egyptian-competitor-analyzer/issues"
+
+[project.scripts]
+analyze = "main:asyncio.run(main())"
+
+[tool.setuptools.packages.find]
+exclude = [".venv*", "output*"]
